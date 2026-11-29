@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://b2fi6g2dve3mq"]
+
+[ext_resource type="Script" uid="uid://gpqe2iso3fa7" path="res://math_question_system.gd" id="1_tdkm2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rf4ud"]
+bg_color = Color(0.038999993, 0.09793327, 0.26, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.24959998, 0.75872004, 0.96, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="MathQuestionSystem" type="CanvasLayer" unique_id=68752325]
+script = ExtResource("1_tdkm2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1670105820]
+
+[node name="PopupContainer" type="Control" parent="CanvasLayer" unique_id=755803435]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="CanvasLayer/PopupContainer" unique_id=1220069206]
+custom_minimum_size = Vector2(500, 250)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 580.0
+offset_bottom = 330.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_rf4ud")
+
+[node name="Content" type="VBoxContainer" parent="CanvasLayer/PopupContainer/Panel" unique_id=2122557974]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="QuestionLabel" type="Label" parent="CanvasLayer/PopupContainer/Panel/Content" unique_id=1649253640]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Solve the math problem!"
+horizontal_alignment = 1
+
+[node name="TimerLabel" type="Label" parent="CanvasLayer/PopupContainer/Panel/Content" unique_id=1183830889]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "5s"
+horizontal_alignment = 1
+
+[node name="AnswerButtons" type="HBoxContainer" parent="CanvasLayer/PopupContainer/Panel/Content" unique_id=1645372629]
+layout_mode = 2
+
+[node name="Answer1" type="Button" parent="CanvasLayer/PopupContainer/Panel/Content/AnswerButtons" unique_id=2105899065]
+layout_mode = 2
+focus_mode = 0
+text = "10"
+
+[node name="Answer2" type="Button" parent="CanvasLayer/PopupContainer/Panel/Content/AnswerButtons" unique_id=1421022148]
+layout_mode = 2
+focus_mode = 0
+text = "15"
+
+[node name="Answer3" type="Button" parent="CanvasLayer/PopupContainer/Panel/Content/AnswerButtons" unique_id=1958652407]
+layout_mode = 2
+focus_mode = 0
+text = "20"
+
+[node name="Answer4" type="Button" parent="CanvasLayer/PopupContainer/Panel/Content/AnswerButtons" unique_id=327886005]
+layout_mode = 2
+focus_mode = 0
+text = "25"
+
+[node name="RewardLabel" type="Label" parent="CanvasLayer/PopupContainer/Panel/Content" unique_id=1751898040]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Reward: Speed Boost ⚡"
+horizontal_alignment = 1

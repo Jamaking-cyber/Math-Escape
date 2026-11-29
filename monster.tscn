@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://boswh142qvpay"]
+
+[ext_resource type="Script" uid="uid://dwdvgtcula5k8" path="res://monster.gd" id="1_mrqeg"]
+[ext_resource type="Texture2D" uid="uid://bruwmdg0ph46p" path="res://addons/godot_super-wakatime/Stone Golem Animation Sprite Sheet.png" id="3_ga5te"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cox4p"]
+size = Vector2(354, 302)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ga5te"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(20, 205, 208, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vr0w3"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(228, 205, 208, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6tndq"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(644, 205, 208, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ngjm"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(852, 205, 208, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uhkt7"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(1060, 205, 208, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3r7jw"]
+atlas = ExtResource("3_ga5te")
+region = Rect2(1268, 205, 208, 201)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rf4ud"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ga5te")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vr0w3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6tndq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ngjm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uhkt7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3r7jw")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 12.0
+}]
+
+[node name="Monster" type="Area2D" unique_id=1088700793]
+script = ExtResource("1_mrqeg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1531348226]
+position = Vector2(198, 303)
+shape = SubResource("RectangleShape2D_cox4p")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=190365252]
+position = Vector2(189.74998, 290.5)
+scale = Vector2(1.7694174, 1.7450001)
+sprite_frames = SubResource("SpriteFrames_rf4ud")
+animation = &"run"

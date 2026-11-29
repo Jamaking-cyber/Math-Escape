@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://clsnr542r8urr"]
+
+[ext_resource type="Texture2D" uid="uid://bo0ukl1ppk0w2" path="res://addons/godot_super-wakatime/Pixel Bat Flight Animation Strip.png" id="1_pb2o4"]
+[ext_resource type="Script" uid="uid://cf7xte87jal0p" path="res://bat.gd" id="1_tofr1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tofr1"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(0, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vobq3"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(221, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1tubu"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(442, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3tecl"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(663, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp0fn"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(884, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulak1"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(1105, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0pjmi"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(1326, 0, 221, 887)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5s65s"]
+atlas = ExtResource("1_pb2o4")
+region = Rect2(1547, 0, 221, 887)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e0b2t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tofr1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vobq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1tubu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3tecl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp0fn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulak1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0pjmi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5s65s")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pb2o4"]
+radius = 53.009434
+
+[node name="Bat" type="Area2D" unique_id=1688979922]
+position = Vector2(400, 300)
+script = ExtResource("1_tofr1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=949989030]
+position = Vector2(-8, -186.00002)
+scale = Vector2(0.5404412, 0.37098366)
+sprite_frames = SubResource("SpriteFrames_e0b2t")
+animation = &"fly"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=168610125]
+position = Vector2(-10, -201)
+shape = SubResource("CircleShape2D_pb2o4")

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c2fn3sa33qp3j"]
+
+[ext_resource type="Texture2D" uid="uid://t5h1cuvc3tt1" path="res://addons/godot_super-wakatime/Moonlit Ruins Beneath a Dark Fortress.png" id="1_5wsou"]
+
+[node name="WorldBackground" type="Node2D" unique_id=236906660]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=2071327447]
+repeat_size = Vector2(1920, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=936005924]
+z_index = -10
+position = Vector2(515.74994, 158.02348)
+scale = Vector2(1.1863039, 1.0074887)
+texture = ExtResource("1_5wsou")

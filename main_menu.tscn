@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://bqpnims74ntbv"]
+
+[ext_resource type="Script" uid="uid://ddfc7k1c5gxnf" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="AudioStream" uid="uid://durvpntlm8ncs" path="res://Audio/button_click.wav.mp3" id="2_7vrkn"]
+
+[node name="MainMenu" type="Control" unique_id=138052867]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_06t4h")
+
+[node name="Background" type="ColorRect" parent="." unique_id=998708619]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0627451, 0.09411765, 0.15294118, 1)
+
+[node name="UI" type="VBoxContainer" parent="Background" unique_id=912543713]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -50.5
+offset_right = 20.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+
+[node name="Title" type="Label" parent="Background/UI" unique_id=17106505]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "MATH ESCAPE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Background/UI" unique_id=1345800271]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5803922, 0.6392157, 0.72156864, 1)
+theme_override_font_sizes/font_size = 18
+text = "RUN. THINK. SURVIVE."
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="Background/UI" unique_id=1041072526]
+custom_minimum_size = Vector2(280, 65)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "▶ PLAY"
+
+[node name="BestScoreLabel" type="Label" parent="Background/UI" unique_id=1455190867]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98039216, 0.8, 0.08235294, 1)
+theme_override_font_sizes/font_size = 22
+text = "BEST SCORE: 0"
+horizontal_alignment = 1
+
+[node name="QuitButton" type="Button" parent="Background/UI" unique_id=434709119]
+custom_minimum_size = Vector2(280, 55)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "QUIT"
+
+[node name="ButtonClickAudio" type="AudioStreamPlayer" parent="." unique_id=37983434]
+stream = ExtResource("2_7vrkn")
