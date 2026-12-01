@@ -35,3 +35,15 @@ extra speed for John.If you get them incorrect,there will be a penalty like slow
 
 ## Play the Game
 Play Math Escape here: https://whitebatman.itch.io/math-escape
+
+
+## Screenshots from the Math Escape
+
+### Gameplay
+![Gameplay 1](./Screenshot%202026-11-28%20194956.png)
+
+![Gameplay 2](./Screenshot%202026-11-28%20195005.png)
+
+![Gameplay 3](./Screenshot%202026-11-28%20195010.png)
+
+![Gameplay 4](./Screenshot%202026-11-28%20195026.png)
